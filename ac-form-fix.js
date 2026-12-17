@@ -1,5 +1,5 @@
 (function () {
-  // 1. Load the ActiveCampaign form (renders into <div class="_form_1">) 
+  // 1. Load the ActiveCampaign form (renders into <div class="_form_1">)
   var ac = document.createElement('script');
   ac.src = 'https://fivebcapital.activehosted.com/f/embed.php?id=1';
   ac.charset = 'utf-8';
